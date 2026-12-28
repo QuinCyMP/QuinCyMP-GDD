@@ -86,6 +86,8 @@ agents/
 
 Prose is written in the team's working language. Every name of a thing in the game is English, because the names in the document must be the names in the code. The skill was first written for a Thai-speaking team and is now maintained in English.
 
+Thai translation (ภาษาไทย): [SKILL.md](i18n/th/SKILL.md) · [Phase A: เริ่มจากศูนย์](i18n/th/references/bootstrap.md). Other references remain in English.
+
 ## Credits
 
 The structure of this skill follows two sets of skills whose authors publish them under MIT: [pstack](https://github.com/cursor/plugins/tree/main/pstack) by poteto (short `SKILL.md` with phases, a `references/` folder read on demand, a delivery checklist and a final-response section) and [Matt Pocock's skills](https://github.com/mattpocock/skills) (trigger-led descriptions, decisions interviewed in rounds, reference files linked with the condition for reading them). No text from either was copied.
